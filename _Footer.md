@@ -1,0 +1,1 @@
+https://github.com/galeneca/android-tvheadend.wiki.git
